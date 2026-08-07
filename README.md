@@ -29,4 +29,4 @@ This project is an interactive Power BI dashboard built using Blinkit sales data
 - Analyzed item categories and customer ratings.
 
 ## Author
-Krishna Gupta
+Krishna 
